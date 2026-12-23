@@ -3,207 +3,392 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pedro Cassiano — English Teacher &amp; Language Specialist</title>
-<meta name="description" content="Pedro Henrique dos Santos Cassiano — English teacher (C2) from Brazil with about seven years of teaching experience, educational content creator, and AI speaking-practice builder. Available for remote language, education and AI evaluation projects.">
+<title>Pedro Cassiano — English Teacher & Language Specialist</title>
+<meta name="description" content="Pedro Henrique dos Santos Cassiano — English teacher (C2) from Brazil, about seven years of teaching, educational content creator, available for remote AI training, language evaluation and education projects in English and Portuguese.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#17202b; --muted:#55636f; --line:#dde4ea; --bg:#ffffff; --soft:#f4f7fa;
-    --accent:#0f5e8c; --accent-soft:#e8f2f8; --radius:14px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
-  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
-  header.site{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
-  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
-  .brand{font-weight:700;letter-spacing:.2px}
-  nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
-  nav a{color:var(--muted)}
-  nav a:hover{color:var(--accent)}
-  section{padding:52px 0 8px}
-  h1{font-size:2.5rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.5px}
-  h2{font-size:1.45rem;margin:0 0 18px;letter-spacing:-.2px}
-  h3{font-size:1.08rem;margin:0 0 4px}
-  p{margin:0 0 14px}
-  .hero{padding:64px 0 8px}
-  .kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:12px}
-  .tagline{font-size:1.22rem;color:var(--muted);max-width:42em}
-  .meta{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 6px}
-  .chip{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 14px;font-size:.9rem;font-weight:600}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-  .card{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-  .card p{color:var(--muted);font-size:.97rem;margin:0}
-  .role{border-left:3px solid var(--accent);padding:2px 0 2px 18px;margin-bottom:26px}
-  .role .when{color:var(--accent);font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.06em}
-  .role .where{color:var(--muted);margin-bottom:6px}
-  .role ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
-  .role li{margin-bottom:4px}
-  ul.plain{margin:0;padding-left:20px;color:var(--muted)}
-  ul.plain li{margin-bottom:6px}
-  .skills{display:flex;gap:10px;flex-wrap:wrap}
-  .skill{border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-size:.93rem;background:#fff}
-  .note{background:var(--accent-soft);border-radius:var(--radius);padding:20px 22px}
-  .note p{margin:0}
-  footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.93rem}
-  .pt{color:var(--muted);font-size:.95rem}
-  @media (max-width:560px){h1{font-size:2rem}.tagline{font-size:1.08rem}section{padding-top:40px}}
-  @media (prefers-color-scheme:dark){
-    :root{--ink:#e8edf2;--muted:#a7b4c0;--line:#2a3644;--bg:#10161e;--soft:#161e29;--accent:#6db9e2;--accent-soft:#18303f}
-    header.site{background:rgba(16,22,30,.94)}
-    .skill{background:var(--soft)}
-  }
+:root{
+  --bg:#f7f5f0; --bg2:#fffdf8; --ink:#17202b; --muted:#5a6774; --line:#e3ddd2;
+  --navy:#102a43; --navy2:#0b1d30; --teal:#0e7c7b; --amber:#e9a13b; --amber-soft:#fdf0dc;
+  --card:#ffffff; --chip:#eef4f4; --shadow:0 18px 45px rgba(16,42,67,.10);
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:Fraunces,Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.15;margin:0 0 10px}
+h3{font-size:1.08rem;margin:0 0 6px;line-height:1.35}
+p{margin:0 0 14px}
+section{padding:76px 0 10px}
+.eyebrow{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;margin-bottom:12px}
+.lead{color:var(--muted);max-width:46em;font-size:1.06rem}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.monogram{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-family:Fraunces,Georgia,serif;font-weight:700;background:linear-gradient(135deg,var(--navy),var(--teal));box-shadow:var(--shadow)}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:.78rem;letter-spacing:.04em}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.95rem;font-weight:600}
+nav a{color:var(--muted)} nav a:hover{color:var(--teal);text-decoration:none}
+.theme-btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.theme-btn:hover{border-color:var(--teal);color:var(--teal)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,rgba(233,161,59,.35),transparent 60%),radial-gradient(800px 520px at -10% 110%,rgba(14,124,123,.45),transparent 60%),linear-gradient(150deg,var(--navy2),var(--navy) 55%,#14425e);color:#f4f7fa;padding:88px 0 72px}
+.hero .eyebrow{color:var(--amber)}
+.hero h1{font-size:clamp(2.5rem,6vw,4.2rem);line-height:1.05;margin:0 0 18px;max-width:14em}
+.hero h1 em{font-style:italic;color:var(--amber)}
+.hero .tagline{font-size:clamp(1.05rem,2vw,1.25rem);color:#d7e3ee;max-width:42em}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 34px}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:13px 24px;font-weight:800;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--amber);color:#231603;box-shadow:0 12px 28px rgba(233,161,59,.35)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{border-color:#fff}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);border-radius:999px;padding:6px 15px;font-size:.9rem;font-weight:600}
+.chip strong{color:var(--amber)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:44px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:20px;backdrop-filter:blur(6px)}
+.stat .num{font-family:Fraunces,Georgia,serif;font-size:2.1rem;font-weight:700;line-height:1;color:#fff}
+.stat .num span{color:var(--amber)}
+.stat .lbl{color:#c3d2e0;font-size:.92rem;margin-top:7px;line-height:1.45}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 4px 18px rgba(16,42,67,.05);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--chip);color:var(--teal);margin-bottom:16px}
+.card p{color:var(--muted);font-size:.97rem;margin:0}
+.card .tag{display:inline-block;margin-top:14px;background:var(--amber-soft);color:#8a5a12;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:700}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:start}
+.honest{background:var(--navy);color:#e6eef6;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.honest h3{color:var(--amber);font-family:Fraunces,Georgia,serif;font-size:1.3rem}
+.honest p{color:#c9d8e6;font-size:.98rem}
+.honest p:last-child{margin:0}
+.pt{color:var(--muted);font-size:.96rem;border-left:3px solid var(--amber);padding-left:14px}
+
+/* timeline */
+.timeline{position:relative;margin-top:34px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--teal),var(--amber));border-radius:2px}
+.role{position:relative;padding-bottom:34px}
+.role:last-child{padding-bottom:6px}
+.role::before{content:"";position:absolute;left:-34px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--teal)}
+.role.now::before{border-color:var(--amber)}
+.role .when{color:var(--teal);font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+.role .where{color:var(--muted);margin-bottom:6px;font-size:.96rem}
+.role ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.role li{margin-bottom:5px}
+.role li::marker{color:var(--amber)}
+
+/* skills */
+.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+.skill-group{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.skill-group h3{margin-bottom:14px}
+.pills{display:flex;gap:9px;flex-wrap:wrap}
+.pill{background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:600}
+.pill.learning{background:var(--amber-soft);color:#8a5a12}
+.lang-row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.lang-row:last-child{border-bottom:0}
+.lang-row .lvl{font-weight:800;color:var(--teal);white-space:nowrap}
+
+/* education */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+.edu .card .when{color:var(--teal);font-weight:800;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+
+/* project */
+.project{background:linear-gradient(140deg,var(--navy2),#14425e);color:#eaf1f8;border-radius:26px;padding:40px;box-shadow:var(--shadow);margin-top:30px;position:relative;overflow:hidden}
+.project::after{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(233,161,59,.4),transparent 65%)}
+.project h3{font-family:Fraunces,Georgia,serif;font-size:1.7rem;color:#fff;position:relative;z-index:1}
+.project p{color:#c9d8e6;max-width:44em;position:relative;z-index:1}
+.project .btn{position:relative;z-index:1;margin-top:8px}
+
+/* contact */
+.contact{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:44px;text-align:center;box-shadow:var(--shadow);margin-top:30px}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--muted);max-width:38em;margin-left:auto;margin-right:auto}
+.contact .btn{margin-top:14px;background:var(--navy);color:#fff}
+.contact .btn:hover{background:var(--teal)}
+
+footer{margin-top:80px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.93rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn,.card{transition:none}}
+
+@media (max-width:760px){
+  .about-grid{grid-template-columns:1fr}
+  section{padding-top:56px}
+  .hero{padding:60px 0 52px}
+  .project,.contact{padding:28px}
+  nav{display:none}
+}
+
+/* dark mode */
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d141d;--bg2:#101a26;--ink:#e8edf2;--muted:#a7b4c0;--line:#243242;--card:#141f2c;--chip:#17302f;--amber-soft:#3a2c14;--shadow:0 18px 45px rgba(0,0,0,.45)}
+  .card .tag,.pill.learning{color:var(--amber)}
+  .contact .btn{background:var(--amber);color:#231603}
+}
+html[data-theme="dark"]{--bg:#0d141d;--bg2:#101a26;--ink:#e8edf2;--muted:#a7b4c0;--line:#243242;--card:#141f2c;--chip:#17302f;--amber-soft:#3a2c14;--shadow:0 18px 45px rgba(0,0,0,.45)}
+html[data-theme="dark"] .card .tag,html[data-theme="dark"] .pill.learning{color:var(--amber)}
+html[data-theme="dark"] .contact .btn{background:var(--amber);color:#231603}
+html[data-theme="light"]{--bg:#f7f5f0;--bg2:#fffdf8;--ink:#17202b;--muted:#5a6774;--line:#e3ddd2;--card:#ffffff;--chip:#eef4f4;--amber-soft:#fdf0dc;--shadow:0 18px 45px rgba(16,42,67,.10)}
+html[data-theme="light"] .card .tag,html[data-theme="light"] .pill.learning{color:#8a5a12}
+html[data-theme="light"] .contact .btn{background:var(--navy);color:#fff}
 </style>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
-    <div class="brand">Pedro Cassiano</div>
+    <a class="brand" href="#top">
+      <span class="monogram" aria-hidden="true">P</span>
+      <span>Pedro Cassiano<small>English Teacher · Language Specialist</small></span>
+    </a>
     <nav aria-label="Sections">
       <a href="#about">About</a>
       <a href="#projects">Project areas</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
-      <a href="#work">My work</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle light and dark mode">🌙 Dark</button>
   </div>
 </header>
 
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">English teacher · Language specialist · São Vicente, Brazil</p>
+    <h1>Pedro Henrique dos Santos <em>Cassiano</em></h1>
+    <p class="tagline">I have taught English for about seven years — mostly one-to-one, online, to Brazilian learners of all ages and levels. I create educational materials, review language carefully, and help train other teachers. I am now bringing that experience to remote projects, including AI training and language evaluation work in English and Portuguese.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#contact">Work with me</a>
+      <a class="btn btn-ghost" href="#experience">See my experience</a>
+    </div>
+    <div class="chips">
+      <span class="chip"><strong>English</strong> · C2 fluent</span>
+      <span class="chip"><strong>Portuguese</strong> · native</span>
+      <span class="chip">Remote · asynchronous</span>
+      <span class="chip">Outlier skills: Aether Generalist · Brazilian Portuguese</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">7<span>+</span></div><div class="lbl">years teaching English, from children to advanced adults</div></div>
+      <div class="stat"><div class="num">13<span>+</span></div><div class="lbl">trial lessons per working day in December 2026 — assessing a new student every 30 minutes</div></div>
+      <div class="stat"><div class="num">C2</div><div class="lbl">English proficiency, used daily in lessons, training and materials</div></div>
+      <div class="stat"><div class="num">A1–C1</div><div class="lbl">CEFR levels I teach and assess, with clear level descriptors</div></div>
+    </div>
+  </div>
+</div>
+
 <main class="wrap">
 
-  <section class="hero" id="top">
-    <p class="kicker">English teacher · Language specialist · Brazil</p>
-    <h1>Pedro Henrique dos Santos Cassiano</h1>
-    <p class="tagline">I have taught English for about seven years, mostly to Brazilian learners of all ages and levels. I create educational materials, review language carefully, and build small interactive tools for my students. I am looking to contribute that experience to remote projects — including AI training and evaluation work in English and Portuguese.</p>
-    <div class="meta">
-      <span class="chip">English — C2 (fluent)</span>
-      <span class="chip">Portuguese — native</span>
-      <span class="chip">Italian — basic</span>
-      <span class="chip">São Vicente, SP, Brazil</span>
-      <span class="chip">Remote · asynchronous</span>
+  <section id="about" class="reveal">
+    <p class="eyebrow">About</p>
+    <h2>Language judgment, trained in the classroom</h2>
+    <div class="about-grid">
+      <div>
+        <p class="lead">Teaching is my main profession. Day to day, I run one-to-one English lessons online, prepare materials tailored to each student, and assess speaking and writing against clear CEFR level descriptors. That work has trained a practical skill set: noticing small language errors, explaining why something sounds natural or not, following a rubric consistently, and writing feedback that is honest and useful.</p>
+        <p class="lead">I also help recruit, select and train other teachers, and I build interactive learning materials for my students with the support of AI tools. Alongside teaching, I am studying occupational safety — a field I am genuinely interested in, and one where precise, careful language matters.</p>
+        <p class="pt" lang="pt-BR">Em resumo: professor de inglês há cerca de sete anos, criador de materiais educacionais e estudante de Segurança do Trabalho, disponível para projetos remotos em inglês e português.</p>
+      </div>
+      <aside class="honest">
+        <h3>Honestly, though</h3>
+        <p>I am not an engineer or a researcher, and I will not pretend to be one. I am also a beginner in programming — currently learning the basics.</p>
+        <p>What I do offer is solid language judgment in English and Portuguese, real teaching and assessment experience, attention to detail, and reliability on remote, deadline-based work.</p>
+      </aside>
     </div>
   </section>
 
-  <section id="about">
-    <h2>About</h2>
-    <p>Teaching is my main profession. Day to day, I run one-to-one English lessons online, prepare materials tailored to each student, and assess speaking and writing against clear level descriptors (CEFR A1–C1). That work has trained a practical skill set: noticing small language errors, explaining why something sounds natural or not, following a rubric consistently, and writing feedback that is honest and useful.</p>
-    <p>Outside the classroom, I build interactive learning materials with HTML, CSS and JavaScript, and I am currently studying occupational safety — a field I am genuinely interested in, and one where precise, careful language matters. I am not an engineer or a researcher, and I will not pretend to be one. What I offer is solid language judgment, teaching experience, attention to detail, and reliability on remote, deadline-based work.</p>
-    <p class="pt" lang="pt-BR">Em resumo: professor de inglês há cerca de sete anos, criador de materiais educacionais e estudante de Segurança do Trabalho, disponível para projetos remotos em inglês e português.</p>
-  </section>
-
-  <section id="projects">
-    <h2>Where I can contribute to projects</h2>
+  <section id="projects" class="reveal">
+    <p class="eyebrow">Project areas</p>
+    <h2>Where I can contribute</h2>
+    <p class="lead">Four areas where my daily work translates directly into project work.</p>
     <div class="grid">
       <div class="card">
+        <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
         <h3>Language evaluation &amp; AI training</h3>
         <p>Reviewing, rating and correcting English and Portuguese text for accuracy, naturalness, tone and clarity — the same judgment I use daily when assessing learners' speaking and writing.</p>
+        <span class="tag">Aether Generalist · Brazilian Portuguese</span>
       </div>
       <div class="card">
+        <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
         <h3>Educational content</h3>
         <p>Writing and reviewing lesson content, exercises, explanations and feedback, from beginner to advanced levels, with a conversation-first (ESL / Dogme ELT) approach.</p>
+        <span class="tag">7 years of materials</span>
       </div>
       <div class="card">
+        <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg></div>
         <h3>Content creation &amp; review</h3>
-        <p>Creating clear, structured written content in English and Portuguese, proofreading, and checking material against guidelines and rubrics.</p>
+        <p>Creating clear, structured written content in English and Portuguese, proofreading, and checking material against guidelines and rubrics — consistently, item after item.</p>
+        <span class="tag">EN / PT proofreading</span>
       </div>
       <div class="card">
-        <h3>Occupational health &amp; safety knowledge</h3>
-        <p>Currently training as an occupational safety technician, with coursework on Brazilian safety regulations (NRs). Useful for reviewing safety-related content for correctness and clarity — within my current level of training.</p>
+        <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4"/></svg></div>
+        <h3>Occupational health &amp; safety</h3>
+        <p>Currently training as an occupational safety technician, with coursework on Brazilian safety regulations (NRs). Useful for reviewing safety-related content — within my current level of training.</p>
+        <span class="tag">In training · NRs</span>
       </div>
     </div>
   </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-
-    <div class="role">
-      <div class="when">2025 — present</div>
-      <h3>English Teacher — King of Languages</h3>
-      <p class="where">Online · trial and regular one-to-one lessons</p>
-      <ul>
-        <li>Teach trial and regular lessons to students from beginner to advanced levels, assessing level and learning needs in a first session.</li>
-        <li>Also involved in teacher recruitment, selection and training.</li>
-        <li>Create teaching materials and propose improvements to the school's learning platform.</li>
-      </ul>
-    </div>
-
-    <div class="role">
-      <div class="when">2025 — 2026</div>
-      <h3>Language Instructor — Instituto Projeto Neymar Jr.</h3>
-      <p class="where">Social project · language instruction</p>
-      <ul>
-        <li>Taught languages within a community education project.</li>
-      </ul>
-    </div>
-
-    <div class="role">
-      <div class="when">2022 — 2025</div>
-      <h3>English Instructor &amp; Coordination Assistant — Minds English School</h3>
-      <p class="where">Language school</p>
-      <ul>
-        <li>Taught English classes and supported academic coordination.</li>
-      </ul>
-    </div>
-
-    <div class="role">
-      <div class="when">Ongoing</div>
-      <h3>Independent Teacher — English Flow</h3>
-      <p class="where">Own teaching brand</p>
-      <ul>
-        <li>Private students, interactive HTML/CSS/JS lesson materials, and a speaking-practice website with AI feedback built for my learners.</li>
-      </ul>
+  <section id="experience" class="reveal">
+    <p class="eyebrow">Experience</p>
+    <h2>Where I have worked</h2>
+    <div class="timeline">
+      <div class="role now">
+        <div class="when">2025 — present</div>
+        <h3>English Teacher — King of Languages</h3>
+        <p class="where">Online · trial and regular one-to-one lessons</p>
+        <ul>
+          <li>Teach trial and regular lessons from beginner to advanced levels, assessing each new student's level and learning needs in a first 30-minute session — 13+ trial lessons per working day in December 2026.</li>
+          <li>Also involved in teacher recruitment, selection and training.</li>
+          <li>Create teaching materials and propose improvements to the school's learning platform.</li>
+        </ul>
+      </div>
+      <div class="role">
+        <div class="when">2025 — 2026</div>
+        <h3>Language Instructor — Instituto Projeto Neymar Jr.</h3>
+        <p class="where">Social project · language instruction</p>
+        <ul><li>Taught languages within a community education project.</li></ul>
+      </div>
+      <div class="role">
+        <div class="when">2022 — 2025</div>
+        <h3>English Instructor &amp; Coordination Assistant — Minds English School</h3>
+        <p class="where">Language school</p>
+        <ul><li>Taught English classes and supported academic coordination.</li></ul>
+      </div>
+      <div class="role now">
+        <div class="when">Ongoing</div>
+        <h3>Independent Teacher — English Flow</h3>
+        <p class="where">Own teaching brand</p>
+        <ul><li>Private students and interactive lesson materials — conversation simulations, quizzes and flashcards — built with the support of AI tools, designed around one idea: the student should speak most of the time.</li></ul>
+      </div>
     </div>
   </section>
 
-  <section id="education">
-    <h2>Education &amp; courses</h2>
-    <ul class="plain">
-      <li><strong>Occupational Safety Technician</strong> (Técnico em Segurança do Trabalho) — Grau Técnico, in progress since December 2026, expected completion 2028.</li>
-      <li><strong>Occupational safety courses</strong> — ENAP — Escola Nacional de Administração Pública: topics including NR-12 (machinery safety), Occupational Hygiene, Chemical Risks, and Telework.</li>
-      <li><strong>Certified Clinical Psychoanalyst</strong> — Therapist University; further free-course study in psychoanalysis in progress.</li>
-      <li><strong>Languages</strong> — Portuguese (native), English (C2, fluent), Italian (basic).</li>
-    </ul>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <span class="skill">English teaching &amp; assessment (CEFR)</span>
-      <span class="skill">Text review &amp; proofreading (EN/PT)</span>
-      <span class="skill">Educational content creation</span>
-      <span class="skill">HTML / CSS / JavaScript</span>
-      <span class="skill">Basic Python &amp; SQL</span>
-      <span class="skill">Canva</span>
-      <span class="skill">Attention to detail</span>
-      <span class="skill">Remote asynchronous work</span>
+  <section id="education" class="reveal">
+    <p class="eyebrow">Education &amp; courses</p>
+    <h2>What I am studying</h2>
+    <div class="edu">
+      <div class="card">
+        <div class="when">In progress · 2026 — 2028</div>
+        <h3>Occupational Safety Technician</h3>
+        <p>Técnico em Segurança do Trabalho at Grau Técnico, started December 2026, expected completion 2028.</p>
+      </div>
+      <div class="card">
+        <div class="when">Coursework</div>
+        <h3>Occupational safety courses</h3>
+        <p>ENAP — Escola Nacional de Administração Pública: topics including NR-12 (machinery safety), Occupational Hygiene, Chemical Risks, and Telework.</p>
+      </div>
+      <div class="card">
+        <div class="when">Certified</div>
+        <h3>Clinical Psychoanalyst</h3>
+        <p>Certified by Therapist University, with further free-course study in psychoanalysis in progress.</p>
+      </div>
     </div>
   </section>
 
-  <section id="work">
-    <h2>My work</h2>
-    <div class="note">
-      <p><strong>English Flow — Speaking Practice:</strong> a website I built so my students can practise speaking English with structured prompts and AI-assisted feedback, organised by level and grammar topic. <a href="https://cassiano013-sts.github.io/english-flow-speaking-practice/">cassiano013-sts.github.io/english-flow-speaking-practice</a></p>
+  <section id="skills" class="reveal">
+    <p class="eyebrow">Skills</p>
+    <h2>What I bring to a project</h2>
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <div class="lang-row"><span>Portuguese</span><span class="lvl">Native</span></div>
+        <div class="lang-row"><span>English</span><span class="lvl">C2 · fluent</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Core strengths</h3>
+        <div class="pills">
+          <span class="pill">English teaching &amp; assessment (CEFR)</span>
+          <span class="pill">Text review &amp; proofreading (EN/PT)</span>
+          <span class="pill">Educational content creation</span>
+          <span class="pill">Rubric-based evaluation</span>
+          <span class="pill">Teacher training</span>
+          <span class="pill">Attention to detail</span>
+          <span class="pill">Remote asynchronous work</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Tools &amp; learning</h3>
+        <div class="pills">
+          <span class="pill">Canva</span>
+          <span class="pill">AI-assisted material creation</span>
+          <span class="pill learning">HTML / CSS / JavaScript — beginner, learning</span>
+          <span class="pill learning">Python — beginner, learning</span>
+        </div>
+      </div>
     </div>
-    <p style="margin-top:16px">I also produce interactive slide decks and exercises for my lessons — conversation simulations, quizzes and flashcards — designed around one idea: the student should speak most of the time.</p>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>The best way to reach me about project work is through my professional Instagram: <a href="https://www.instagram.com/teacherpedrocassiano">@teacherpedrocassiano</a>.</p>
-    <p class="pt" lang="pt-BR">Para projetos e parcerias, fale comigo pelo Instagram profissional acima.</p>
+  <section id="work" class="reveal">
+    <p class="eyebrow">My work</p>
+    <h2>A project of my own</h2>
+    <div class="project">
+      <h3>English Flow — Speaking Practice</h3>
+      <p>A website I created for my students, with the support of AI tools, so they can practise speaking English with structured prompts and AI-assisted feedback — organised by level and grammar topic, with progressive listening: audio first, then the written question, then translation.</p>
+      <a class="btn btn-primary" href="https://cassiano013-sts.github.io/english-flow-speaking-practice/" target="_blank" rel="noopener">Visit English Flow ↗</a>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's talk about your project</h2>
+      <p>The best way to reach me about project work is through my professional Instagram. I reply in English or Portuguese.</p>
+      <a class="btn" href="https://www.instagram.com/teacherpedrocassiano" target="_blank" rel="noopener">@teacherpedrocassiano on Instagram</a>
+      <p class="pt" lang="pt-BR" style="border:0;padding:0;margin-top:18px">Para projetos e parcerias, fale comigo pelo Instagram profissional acima.</p>
+    </div>
   </section>
 
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Pedro Henrique dos Santos Cassiano · São Vicente, SP, Brazil · English teacher &amp; language specialist. This page describes my experience as it is — no more, no less.</p>
+    <span>Pedro Henrique dos Santos Cassiano · São Vicente, SP, Brazil</span>
+    <span>English teacher &amp; language specialist — this page describes my experience as it is, no more, no less.</span>
   </div>
 </footer>
 
+<script>
+// Theme toggle (respects system preference by default)
+(function(){
+  var btn=document.getElementById('themeToggle');
+  function current(){
+    var t=document.documentElement.getAttribute('data-theme');
+    if(t) return t;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+  }
+  function label(){ btn.textContent = current()==='dark' ? '☀️ Light' : '🌙 Dark'; }
+  btn.addEventListener('click',function(){
+    document.documentElement.setAttribute('data-theme', current()==='dark'?'light':'dark');
+    label();
+  });
+  label();
+})();
+// Subtle reveal on scroll
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('visible')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
 </body>
 </html>
